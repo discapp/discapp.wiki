@@ -6,3 +6,9 @@ This is where we will store information about the project.  It is better than ke
 
 # Domain Diagram
 ![](https://github.com/discapp/discapp/wiki/images/uml_diagrams/domain_diagram.png)
+
+# Class Diagram
+
+**Note that this just has application or domain layer logic.  The class diagram does not yet have the whole webapp setup.  This is still a work in progress.**
+
+![](https://github.com/discapp/discapp/wiki/images/uml_diagrams/class_diagram.PNG)
